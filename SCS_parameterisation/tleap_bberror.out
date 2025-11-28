@@ -1,0 +1,135 @@
+-I: Adding /home/jackoshea/Programs/ambertools25/dat/leap/prep to search path.
+-I: Adding /home/jackoshea/Programs/ambertools25/dat/leap/lib to search path.
+-I: Adding /home/jackoshea/Programs/ambertools25/dat/leap/parm to search path.
+-I: Adding /home/jackoshea/Programs/ambertools25/dat/leap/cmd to search path.
+-f: Source tleap_bberror.in.
+
+Welcome to LEaP!
+(no leaprc in search path)
+Sourcing: ./tleap_bberror.in
+----- Source: /home/jackoshea/Programs/ambertools25/dat/leap/cmd/leaprc.protein.ff14SB
+----- Source of /home/jackoshea/Programs/ambertools25/dat/leap/cmd/leaprc.protein.ff14SB done
+Log file: ./leap.log
+Loading parameters: /home/jackoshea/Programs/ambertools25/dat/leap/parm/parm10.dat
+Reading title:
+PARM99 + frcmod.ff99SB + frcmod.parmbsc0 + OL3 for RNA
+Loading parameters: /home/jackoshea/Programs/ambertools25/dat/leap/parm/frcmod.ff14SB
+Reading force field modification type file (frcmod)
+Reading title:
+ff14SB protein backbone and sidechain parameters
+Loading library: /home/jackoshea/Programs/ambertools25/dat/leap/lib/amino12.lib
+Loading library: /home/jackoshea/Programs/ambertools25/dat/leap/lib/aminoct12.lib
+Loading library: /home/jackoshea/Programs/ambertools25/dat/leap/lib/aminont12.lib
+----- Source: /home/jackoshea/Programs/ambertools25/dat/leap/cmd/leaprc.gaff
+----- Source of /home/jackoshea/Programs/ambertools25/dat/leap/cmd/leaprc.gaff done
+Log file: ./leap.log
+Loading parameters: /home/jackoshea/Programs/ambertools25/dat/leap/parm/gaff.dat
+Reading title:
+AMBER General Force Field for organic molecules (Version 1.81, May 2017)
+Loading Prep file: ./SCS.prepin
+Loading parameters: ./SCS.frcmod
+Reading force field modification type file (frcmod)
+Reading title:
+Remark line goes here
+Loading PDB file: ./ABLE_E116SCS.pdb
+
+/home/jackoshea/Programs/ambertools25/bin/teLeap: Warning!
+One sided connection. Residue (SCS) missing connect0 atom.
+Created a new atom named: C1 within residue: .R<SCS 116>
+Created a new atom named: N1 within residue: .R<SCS 116>
+Created a new atom named: O1 within residue: .R<SCS 116>
+Created a new atom named: S1 within residue: .R<SCS 116>
+Created a new atom named: C2 within residue: .R<SCS 116>
+Created a new atom named: N2 within residue: .R<SCS 116>
+Created a new atom named: O2 within residue: .R<SCS 116>
+Created a new atom named: S2 within residue: .R<SCS 116>
+Created a new atom named: C3 within residue: .R<SCS 116>
+Created a new atom named: O3 within residue: .R<SCS 116>
+Created a new atom named: C4 within residue: .R<SCS 116>
+Created a new atom named: C5 within residue: .R<SCS 116>
+Created a new atom named: O within residue: .R<SCS 116>
+Created a new atom named: C6 within residue: .R<SCS 116>
+Created a new atom named: C7 within residue: .R<SCS 116>
+Created a new atom named: C8 within residue: .R<SCS 116>
+Created a new atom named: C9 within residue: .R<SCS 116>
+Created a new atom named: C10 within residue: .R<SCS 116>
+Created a new atom named: C11 within residue: .R<SCS 116>
+Created a new atom named: C12 within residue: .R<SCS 116>
+Created a new atom named: C13 within residue: .R<SCS 116>
+Created a new atom named: C14 within residue: .R<SCS 116>
+Created a new atom named: C15 within residue: .R<SCS 116>
+Created a new atom named: C16 within residue: .R<SCS 116>
+Created a new atom named: C17 within residue: .R<SCS 116>
+Created a new atom named: CA within residue: .R<SCS 116>
+Created a new atom named: C within residue: .R<SCS 116>
+Created a new atom named: CB within residue: .R<SCS 116>
+Created a new atom named: H1 within residue: .R<SCS 116>
+Created a new atom named: H2 within residue: .R<SCS 116>
+Created a new atom named: H3 within residue: .R<SCS 116>
+Created a new atom named: H4 within residue: .R<SCS 116>
+Created a new atom named: H5 within residue: .R<SCS 116>
+Created a new atom named: H6 within residue: .R<SCS 116>
+Created a new atom named: H7 within residue: .R<SCS 116>
+Created a new atom named: H8 within residue: .R<SCS 116>
+Created a new atom named: H9 within residue: .R<SCS 116>
+Created a new atom named: H10 within residue: .R<SCS 116>
+Created a new atom named: H01 within residue: .R<SCS 116>
+Created a new atom named: H02 within residue: .R<SCS 116>
+Created a new atom named: H03 within residue: .R<SCS 116>
+Created a new atom named: H04 within residue: .R<SCS 116>
+
+/home/jackoshea/Programs/ambertools25/bin/teLeap: Warning!
+One sided connection. Residue (default_name) missing connect1 atom.
+  total atoms in file: 1961
+  The file contained 42 atoms not in residue templates
+Checking Unit.
+
+/home/jackoshea/Programs/ambertools25/bin/teLeap: Warning!
+The unperturbed charge of the unit (-2.000000) is not zero.
+FATAL:  Atom .R<SCS 116>.A<C1 1> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<N1 2> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<O1 3> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<S1 4> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C2 5> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<N2 6> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<O2 7> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<S2 8> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C3 9> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<O3 10> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C4 11> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C5 12> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<O 13> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C6 14> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C7 15> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C8 16> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C9 17> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C10 18> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C11 19> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C12 20> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C13 21> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C14 22> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C15 23> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C16 24> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C17 25> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<CA 26> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<C 27> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<CB 28> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H1 29> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H2 30> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H3 31> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H4 32> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H5 33> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H6 34> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H7 35> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H8 36> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H9 37> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H10 38> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H01 39> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H02 40> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H03 41> does not have a type.
+FATAL:  Atom .R<SCS 116>.A<H04 42> does not have a type.
+
+/home/jackoshea/Programs/ambertools25/bin/teLeap: Fatal Error!
+Failed to generate parameters
+
+Exiting LEaP: Errors = 1; Warnings = 3; Notes = 0.

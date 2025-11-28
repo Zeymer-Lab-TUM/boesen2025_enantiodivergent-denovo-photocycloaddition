@@ -1,0 +1,9 @@
+source leaprc.protein.ff14SB
+source leaprc.gaff
+
+loadAmberPrep SCS.prepin
+
+x = loadPDB ABLE_E116SCS.pdb  
+
+saveAmberParm x notmade.prmtop notmade.rst
+quit

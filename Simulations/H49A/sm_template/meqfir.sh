@@ -1,0 +1,3 @@
+echo mdwat2.in...
+$AMBERHOME/bin/pmemd.cuda -O -i mdwat2.in -c min0.rst -p ../ABLE_E116SCS_H49A_0129_salts.prmtop -r eq2.rst -o eq2.out -ref min0.rst
+echo done

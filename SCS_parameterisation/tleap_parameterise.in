@@ -1,0 +1,16 @@
+source leaprc.protein.ff14SB
+source leaprc.gaff
+source leaprc.water.tip3p
+
+loadAmberPrep SCS.prepin
+loadAmberParams SCS_bb.frcmod
+
+x = loadPDB ABLE_E116SCS.pdb  
+
+addions x Na+ 0
+solvatebox x TIP3PBOX 12.0
+
+addions x Na+ 45 Cl- 45
+
+saveAmberParm x ABLE_E116SCS.prmtop ABLE_E116SCS.rst
+quit

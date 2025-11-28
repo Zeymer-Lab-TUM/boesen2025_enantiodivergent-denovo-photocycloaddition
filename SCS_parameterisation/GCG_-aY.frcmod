@@ -1,0 +1,127 @@
+Remark line goes here
+MASS
+n4 14.010        0.000               ATTN, no polarizability parameter
+c3 12.010        0.000               ATTN, no polarizability parameter
+c  12.010        0.000               ATTN, no polarizability parameter
+o  16.000        0.000               ATTN, no polarizability parameter
+hx 1.008         0.000               ATTN, no polarizability parameter
+hn 1.008         0.000               ATTN, no polarizability parameter
+n  14.010        0.000               ATTN, no polarizability parameter
+sh 32.060        0.000               ATTN, no polarizability parameter
+h1 1.008         0.000               ATTN, no polarizability parameter
+hs 1.008         0.000               ATTN, no polarizability parameter
+c1 12.010        0.000               ATTN, no polarizability parameter
+
+BOND
+c3-n4    0.00   0.000       ATTN, need revision
+hn-n4    0.00   0.000       ATTN, need revision
+c -c3    0.00   0.000       ATTN, need revision
+c3-hx    0.00   0.000       ATTN, need revision
+c -o     0.00   0.000       ATTN, need revision
+c -n     0.00   0.000       ATTN, need revision
+c3-n     0.00   0.000       ATTN, need revision
+hn-n     0.00   0.000       ATTN, need revision
+c3-c3    0.00   0.000       ATTN, need revision
+c3-h1    0.00   0.000       ATTN, need revision
+c3-sh    0.00   0.000       ATTN, need revision
+hs-sh    0.00   0.000       ATTN, need revision
+c1-c3    0.00   0.000       ATTN, need revision
+c1-o     0.00   0.000       ATTN, need revision
+
+ANGLE
+c -c3-n4    0.000       0.000   ATTN, need revision
+hx-c3-n4    0.000       0.000   ATTN, need revision
+c3-n4-hn    0.000       0.000   ATTN, need revision
+c3-c -o     0.000       0.000   ATTN, need revision
+c3-c -n     0.000       0.000   ATTN, need revision
+c -c3-hx    0.000       0.000   ATTN, need revision
+c -n -c3    0.000       0.000   ATTN, need revision
+c -n -hn    0.000       0.000   ATTN, need revision
+n -c -o     0.000       0.000   ATTN, need revision
+hx-c3-hx    0.000       0.000   ATTN, need revision
+hn-n4-hn    0.000       0.000   ATTN, need revision
+c -c3-n     0.000       0.000   ATTN, need revision
+c3-c3-n     0.000       0.000   ATTN, need revision
+h1-c3-n     0.000       0.000   ATTN, need revision
+c3-n -hn    0.000       0.000   ATTN, need revision
+c3-c3-sh    0.000       0.000   ATTN, need revision
+c3-c3-h1    0.000       0.000   ATTN, need revision
+c -c3-c3    0.000       0.000   ATTN, need revision
+c -c3-h1    0.000       0.000   ATTN, need revision
+c3-sh-hs    0.000       0.000   ATTN, need revision
+h1-c3-sh    0.000       0.000   ATTN, need revision
+h1-c3-h1    0.000       0.000   ATTN, need revision
+c1-c3-n     0.000       0.000   ATTN, need revision
+c3-c1-o     0.000       0.000   ATTN, need revision
+c1-c3-h1    0.000       0.000   ATTN, need revision
+
+DIHE
+o -c -c3-n4   1    0.000         0.000           2.000      ATTN, need revision
+n -c -c3-n4   1    0.000         0.000           2.000      ATTN, need revision
+c3-c -n -c3   1    0.000         0.000           2.000      ATTN, need revision
+c3-c -n -hn   1    0.000         0.000           2.000      ATTN, need revision
+c -c3-n -c    1    0.000         0.000           2.000      ATTN, need revision
+c3-c3-n -c    1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-n -c    1    0.000         0.000           2.000      ATTN, need revision
+o -c -n -c3   1    0.000         0.000           2.000      ATTN, need revision
+o -c -n -hn   1    0.000         0.000           2.000      ATTN, need revision
+o -c -c3-hx   1    0.000         0.000           2.000      ATTN, need revision
+n -c -c3-hx   1    0.000         0.000           2.000      ATTN, need revision
+o -c -c3-hx   0    0.000         0.000           0.000
+n -c -c3-hx   0    0.000         0.000           0.000
+c -c3-n4-hn   1    0.000         0.000           2.000      ATTN, need revision
+hx-c3-n4-hn   1    0.000         0.000           2.000      ATTN, need revision
+hx-c3-n4-hn   0    0.000         0.000           0.000
+c -c3-n4-hn   0    0.000         0.000           0.000
+o -c -c3-n    1    0.000         0.000           2.000      ATTN, need revision
+n -c -c3-n    1    0.000         0.000           2.000      ATTN, need revision
+n -c3-c3-sh   1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-c3-n    1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-c3-n    0    0.000         0.000           0.000
+c3-c -n -c3   0    0.000         0.000           0.000
+c3-c -n -hn   0    0.000         0.000           0.000
+c3-c3-sh-hs   1    0.000         0.000           2.000      ATTN, need revision
+c -c3-c3-sh   1    0.000         0.000           2.000      ATTN, need revision
+c -c3-c3-h1   1    0.000         0.000           2.000      ATTN, need revision
+c -c3-c3-h1   0    0.000         0.000           0.000
+c1-c3-n -c    1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-n -c    0    0.000         0.000           0.000
+o -c -n -c3   0    0.000         0.000           0.000
+o -c -n -hn   0    0.000         0.000           0.000
+o -c -c3-c3   1    0.000         0.000           2.000      ATTN, need revision
+n -c -c3-c3   1    0.000         0.000           2.000      ATTN, need revision
+c -c3-n -hn   1    0.000         0.000           2.000      ATTN, need revision
+c3-c3-n -hn   1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-n -hn   1    0.000         0.000           2.000      ATTN, need revision
+o -c -c3-h1   1    0.000         0.000           2.000      ATTN, need revision
+n -c -c3-h1   1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-c3-sh   1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-c3-h1   1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-c3-h1   0    0.000         0.000           0.000
+h1-c3-sh-hs   1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-sh-hs   0    0.000         0.000           0.000
+o -c1-c3-n    1    0.000         0.000           2.000      ATTN, need revision
+c1-c3-n -hn   1    0.000         0.000           2.000      ATTN, need revision
+h1-c3-n -hn   0    0.000         0.000           0.000
+o -c1-c3-h1   1    0.000         0.000           2.000      ATTN, need revision
+o -c1-c3-h1   0    0.000         0.000           0.000
+
+IMPROPER
+c3-n -c -o          1.1          180.0         2.0          Using the default value
+c -c3-n -hn         1.1          180.0         2.0          Using the default value
+
+NONBON
+  n4          0.0000  0.0000             ATTN, need revision
+  c3          0.0000  0.0000             ATTN, need revision
+  c           0.0000  0.0000             ATTN, need revision
+  o           0.0000  0.0000             ATTN, need revision
+  hx          0.0000  0.0000             ATTN, need revision
+  hn          0.0000  0.0000             ATTN, need revision
+  n           0.0000  0.0000             ATTN, need revision
+  sh          0.0000  0.0000             ATTN, need revision
+  h1          0.0000  0.0000             ATTN, need revision
+  hs          0.0000  0.0000             ATTN, need revision
+  c1          0.0000  0.0000             ATTN, need revision
+
+
+
