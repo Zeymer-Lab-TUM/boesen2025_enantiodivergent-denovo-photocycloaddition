@@ -54,6 +54,7 @@ Our `SCS_bb.frcmod` file can now be populated with the hybrid-typed bond descrip
 | o -c -N -CX | DIHE  | O -C -N -CT   4   10.000       180.000           2.000<br>*from frcmod*                                                                                                              | o -c -N -CX  4   10.000       180.000           2.000                                                                                                            |
 | c3-c -N -CX | DIHE  | CT-C -N -CT   4   10.000       180.000           2.000<br>*from frcmod*                                                                                                              | c3-c -N -CX   4   10.000       180.000           2.000                                                                                                           |
 | CX-C-n-c3   | DIHE  | CT-C -N -CT   4   10.000       180.000           2.000 *from frcmod*                                                                                                                 | CX-C -n -c3   4   10.000       180.000           2.000                                                                                                           |
+
 With `SCS_bb.frcmod`, the structure containing `SCS` can now be parameterised by running `tleap_parameterise.in`:
 ```
 tleap -i tleap_parameterise.in > tleap_parameterise.out
