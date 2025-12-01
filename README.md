@@ -59,7 +59,7 @@ With `SCS_bb.frcmod`, the structure containing `SCS` can now be parameterised by
 ```
 tleap -i tleap_parameterise.in > tleap_parameterise.out
 ```
-Finally making `.prmtop` and `.rst` files from which the simulations can be initiated.
+This finally makes the `.prmtop` and `.rst` files from which the simulations can be initiated.
 
 
 ## Simulations
